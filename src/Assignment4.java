@@ -201,7 +201,7 @@ void main() {
     System.out.println("Most expensive: " + products[1] + "at " + mostExpensive);
     */
 
-    //Opgave 4.30:
+    /*Opgave 4.30:
     String[] names = {"Anna", "Bob", "Carl", "Diana", "Eva"};
     int[] ages = {28, 35, 42, 30, 38};
     double[] salary = {45000, 52000, 58000, 48000, 51000};
@@ -209,6 +209,7 @@ void main() {
     //Employee count:
     int employeeCount = names.length;
     System.out.println("Number of employees: " + employeeCount);
+    */
 
     /*First and last name:
     String firstEmployee = names[0];
@@ -246,8 +247,4 @@ void main() {
 
     8. Java melder fejl, fordi indekser går fra 0-4 og index 5 er uden for arrayets grænser.
      */
-
-
-
-
 }
